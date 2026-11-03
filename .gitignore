@@ -1,0 +1,6 @@
+a.out
+*.o
+gnl
+42test-gnl-station-2022
+42test-gnl-station-2022/*
+
