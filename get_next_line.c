@@ -128,6 +128,7 @@ char	*get_next_line(int fd)
 	if (!line)
 	{
 		free(buffer);
+		buffer = NULL;
 		return (NULL);
 	}
 	buffer = clean_line(buffer);
